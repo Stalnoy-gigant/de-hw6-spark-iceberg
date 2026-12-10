@@ -1,0 +1,4 @@
+stack_size,stacks,medians_30,medians_10,newly_visible,changed_existing,changed_counts,bad_threshold
+1,3112,189,407,218,0,0,0
+2,48616,1088,3487,2399,0,0,0
+3,338381,2419,14114,11695,0,0,0

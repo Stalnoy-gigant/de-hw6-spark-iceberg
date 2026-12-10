@@ -1,0 +1,190 @@
+{
+  "bronze_rows": 229388,
+  "quality": {
+    "segment_rows": 23627,
+    "after_snapshot_date": 2609,
+    "rur_salary_missing_gross": 3,
+    "required_fields": 0,
+    "publication_date": 0,
+    "normalized_skills": 0,
+    "salary_bounds": 0,
+    "salary_currency_and_tax": 24,
+    "salary_net_range": 21,
+    "monthly_rows": {
+      "2023-12-01": 1670,
+      "2024-01-01": 1534,
+      "2024-02-01": 2782,
+      "2024-03-01": 3312,
+      "2024-04-01": 1192,
+      "2024-05-01": 1872,
+      "2024-06-01": 1554,
+      "2024-07-01": 2523,
+      "2024-08-01": 4136,
+      "2024-09-01": 3052
+    },
+    "duplicate_ids": 0,
+    "empty_skill_lists": 7607,
+    "silver_rows": 23627,
+    "with_salary": 14471,
+    "overall_median": 140000.0
+  },
+  "reconciliation": {
+    "top10_rows": 30,
+    "top10_differences": 0,
+    "overall_silver_matches": true,
+    "by_size": [
+      {
+        "stack_size": 1,
+        "stacks": 3112,
+        "frequency_diff": 0,
+        "salaried_diff": 0,
+        "median_diff": 0
+      },
+      {
+        "stack_size": 2,
+        "stacks": 48616,
+        "frequency_diff": 0,
+        "salaried_diff": 0,
+        "median_diff": 0
+      },
+      {
+        "stack_size": 3,
+        "stacks": 338381,
+        "frequency_diff": 0,
+        "salaried_diff": 0,
+        "median_diff": 0
+      }
+    ],
+    "saved_hw3_exports": {
+      "pairs_frequency": {
+        "rows": 48616,
+        "differences": 0
+      },
+      "pairs_salary": {
+        "rows": 1088,
+        "differences": 0
+      },
+      "triples_salary": {
+        "rows": 2419,
+        "differences": 0
+      },
+      "overall": {
+        "rows": 1,
+        "differences": 0
+      }
+    }
+  },
+  "versions": {
+    "snapshots": [
+      {
+        "committed_at_utc": "2026-12-10T14:49:00.031Z",
+        "snapshot_id": "7231086607809421370",
+        "parent_id": null,
+        "operation": "append",
+        "min_with_salary": "30"
+      },
+      {
+        "committed_at_utc": "2026-12-10T14:49:02.238Z",
+        "snapshot_id": "8685057905715379679",
+        "parent_id": "7231086607809421370",
+        "operation": "delete",
+        "min_with_salary": "10"
+      },
+      {
+        "committed_at_utc": "2026-12-10T14:49:02.315Z",
+        "snapshot_id": "6125125041609692253",
+        "parent_id": "8685057905715379679",
+        "operation": "append",
+        "min_with_salary": "10"
+      }
+    ],
+    "refs": {
+      "hw3": "7231086607809421370",
+      "main": "6125125041609692253"
+    },
+    "by_size": [
+      {
+        "stack_size": 1,
+        "stacks": 3112,
+        "medians_30": 189,
+        "medians_10": 407,
+        "newly_visible": 218,
+        "changed_existing": 0,
+        "changed_counts": 0,
+        "bad_threshold": 0
+      },
+      {
+        "stack_size": 2,
+        "stacks": 48616,
+        "medians_30": 1088,
+        "medians_10": 3487,
+        "newly_visible": 2399,
+        "changed_existing": 0,
+        "changed_counts": 0,
+        "bad_threshold": 0
+      },
+      {
+        "stack_size": 3,
+        "stacks": 338381,
+        "medians_30": 2419,
+        "medians_10": 14114,
+        "newly_visible": 11695,
+        "changed_existing": 0,
+        "changed_counts": 0,
+        "bad_threshold": 0
+      }
+    ],
+    "silver_partitions": [
+      {
+        "month": "2023-12-01",
+        "file_count": 1,
+        "record_count": 1670
+      },
+      {
+        "month": "2024-01-01",
+        "file_count": 1,
+        "record_count": 1534
+      },
+      {
+        "month": "2024-02-01",
+        "file_count": 1,
+        "record_count": 2782
+      },
+      {
+        "month": "2024-03-01",
+        "file_count": 1,
+        "record_count": 3312
+      },
+      {
+        "month": "2024-04-01",
+        "file_count": 1,
+        "record_count": 1192
+      },
+      {
+        "month": "2024-05-01",
+        "file_count": 1,
+        "record_count": 1872
+      },
+      {
+        "month": "2024-06-01",
+        "file_count": 1,
+        "record_count": 1554
+      },
+      {
+        "month": "2024-07-01",
+        "file_count": 1,
+        "record_count": 2523
+      },
+      {
+        "month": "2024-08-01",
+        "file_count": 1,
+        "record_count": 4136
+      },
+      {
+        "month": "2024-09-01",
+        "file_count": 1,
+        "record_count": 3052
+      }
+    ]
+  }
+}

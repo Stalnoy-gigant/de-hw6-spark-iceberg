@@ -1,0 +1,5 @@
+pyspark==4.0.1
+pyiceberg[pyarrow,sql-sqlite]==0.10.0
+pyarrow==21.0.0
+duckdb==1.4.2
+reportlab==4.4.6

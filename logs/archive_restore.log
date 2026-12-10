@@ -1,0 +1,166 @@
+Архив распакован отдельно. Проверка SQLite: ok.
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/10 14:49:33 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/10 14:49:35 WARN JdbcCatalog: JDBC catalog is initialized without view support. To auto-migrate the database's schema and enable view support, set jdbc.schema-version=V1
++-----------+-----+
+|file_format|files|
++-----------+-----+
+|    PARQUET|   10|
++-----------+-----+
+
+Месячные партиции Silver: [('2023-12-01', 1670), ('2024-01-01', 1534), ('2024-02-01', 2782), ('2024-03-01', 3312), ('2024-04-01', 1192), ('2024-05-01', 1872), ('2024-06-01', 1554), ('2024-07-01', 2523), ('2024-08-01', 4136), ('2024-09-01', 3052)]
++------------------------+-------------------+-------------------+---------+---------------+
+|committed_at_utc        |snapshot_id        |parent_id          |operation|min_with_salary|
++------------------------+-------------------+-------------------+---------+---------------+
+|2026-12-10T14:49:00.031Z|7231086607809421370|NULL               |append   |30             |
+|2026-12-10T14:49:02.238Z|8685057905715379679|7231086607809421370|delete   |10             |
+|2026-12-10T14:49:02.315Z|6125125041609692253|8685057905715379679|append   |10             |
++------------------------+-------------------+-------------------+---------+---------------+
+
++----+------+-------------------+
+|name|type  |snapshot_id        |
++----+------+-------------------+
+|hw3 |TAG   |7231086607809421370|
+|main|BRANCH|6125125041609692253|
++----+------+-------------------+
+
++----------+------+----------+----------+-------------+----------------+--------------+-------------+
+|stack_size|stacks|medians_30|medians_10|newly_visible|changed_existing|changed_counts|bad_threshold|
++----------+------+----------+----------+-------------+----------------+--------------+-------------+
+|1         |3112  |189       |407       |218          |0               |0             |0            |
+|2         |48616 |1088      |3487      |2399         |0               |0             |0            |
+|3         |338381|2419      |14114     |11695        |0               |0             |0            |
++----------+------+----------+----------+-------------+----------------+--------------+-------------+
+
++----------+----------------------------------------------------------------+-------------+---------------+----------+----------+
+|stack_size|stack                                                           |new_vacancies|new_with_salary|old_median|new_median|
++----------+----------------------------------------------------------------+-------------+---------------+----------+----------+
+|1         |ms powerpoint                                                   |58           |29             |NULL      |69600.000 |
+|1         |написание инструкций                                            |48           |29             |NULL      |120000.000|
+|1         |написание тз                                                    |40           |29             |NULL      |150000.000|
+|2         |1c: предприятие | ms sql                                        |30           |29             |NULL      |125000.000|
+|2         |1с-битрикс | mvc                                                |38           |29             |NULL      |125000.000|
+|2         |1с-битрикс | rest api                                           |57           |29             |NULL      |100000.000|
+|3         |1c erp | 1с: предприятие 8 | 1с: производство                   |29           |29             |NULL      |155000.000|
+|3         |1c: erp | 1с программирование | 1с: бухгалтерия                 |44           |29             |NULL      |180000.000|
+|3         |1c: зарплата и кадры | 1с программирование | 1с: документооборот|33           |29             |NULL      |152250.000|
++----------+----------------------------------------------------------------+-------------+---------------+----------+----------+
+
+PyIceberg: tag hw3 = 390,109; main = 390,109 строк
+{
+  "snapshots": [
+    {
+      "committed_at_utc": "2026-12-10T14:49:00.031Z",
+      "snapshot_id": "7231086607809421370",
+      "parent_id": null,
+      "operation": "append",
+      "min_with_salary": "30"
+    },
+    {
+      "committed_at_utc": "2026-12-10T14:49:02.238Z",
+      "snapshot_id": "8685057905715379679",
+      "parent_id": "7231086607809421370",
+      "operation": "delete",
+      "min_with_salary": "10"
+    },
+    {
+      "committed_at_utc": "2026-12-10T14:49:02.315Z",
+      "snapshot_id": "6125125041609692253",
+      "parent_id": "8685057905715379679",
+      "operation": "append",
+      "min_with_salary": "10"
+    }
+  ],
+  "refs": {
+    "hw3": "7231086607809421370",
+    "main": "6125125041609692253"
+  },
+  "by_size": [
+    {
+      "stack_size": 1,
+      "stacks": 3112,
+      "medians_30": 189,
+      "medians_10": 407,
+      "newly_visible": 218,
+      "changed_existing": 0,
+      "changed_counts": 0,
+      "bad_threshold": 0
+    },
+    {
+      "stack_size": 2,
+      "stacks": 48616,
+      "medians_30": 1088,
+      "medians_10": 3487,
+      "newly_visible": 2399,
+      "changed_existing": 0,
+      "changed_counts": 0,
+      "bad_threshold": 0
+    },
+    {
+      "stack_size": 3,
+      "stacks": 338381,
+      "medians_30": 2419,
+      "medians_10": 14114,
+      "newly_visible": 11695,
+      "changed_existing": 0,
+      "changed_counts": 0,
+      "bad_threshold": 0
+    }
+  ],
+  "silver_partitions": [
+    {
+      "month": "2023-12-01",
+      "file_count": 1,
+      "record_count": 1670
+    },
+    {
+      "month": "2024-01-01",
+      "file_count": 1,
+      "record_count": 1534
+    },
+    {
+      "month": "2024-02-01",
+      "file_count": 1,
+      "record_count": 2782
+    },
+    {
+      "month": "2024-03-01",
+      "file_count": 1,
+      "record_count": 3312
+    },
+    {
+      "month": "2024-04-01",
+      "file_count": 1,
+      "record_count": 1192
+    },
+    {
+      "month": "2024-05-01",
+      "file_count": 1,
+      "record_count": 1872
+    },
+    {
+      "month": "2024-06-01",
+      "file_count": 1,
+      "record_count": 1554
+    },
+    {
+      "month": "2024-07-01",
+      "file_count": 1,
+      "record_count": 2523
+    },
+    {
+      "month": "2024-08-01",
+      "file_count": 1,
+      "record_count": 4136
+    },
+    {
+      "month": "2024-09-01",
+      "file_count": 1,
+      "record_count": 3052
+    }
+  ]
+}
+Все шесть CSV из восстановленного архива побайтово совпали с выводом основного прогона.
